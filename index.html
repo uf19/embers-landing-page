@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Embers — Wood-Fired, Late Into the Night</title>
+<meta name="description" content="Embers is a neighborhood fire-grill restaurant. Order for delivery, or book a table by the grill.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..600&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="ember-field" id="emberField" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="wordmark">Embers</a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#menu">Menu</a>
+      <a href="#order">Order</a>
+      <a href="#visit">Visit</a>
+    </nav>
+    <a href="#order" class="btn btn-primary btn-small">Order delivery</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg">
+      <img src="assets/hero.jpg" alt="" aria-hidden="true">
+    </div>
+    <div class="wrap hero-inner">
+      <p class="eyebrow">Wood-fired &middot; open till 1am</p>
+      <h1>Cooked over<br><em>real fire.</em></h1>
+      <p class="hero-sub">No microwaves. No reheats. Everything at Embers comes off live coals, plated, and out the door in under twenty minutes.</p>
+
+      <div class="grill-ticker" role="status" aria-live="polite">
+        <span class="grill-ticker-label">ON THE GRILL NOW</span>
+        <span class="grill-ticker-item" id="grillItem">Smoked lamb chops</span>
+      </div>
+
+      <div class="hero-ctas">
+        <a href="#order" class="btn btn-primary">Order delivery</a>
+        <a href="#visit" class="btn btn-ghost">Book a table</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section class="section" id="menu">
+    <div class="wrap">
+      <p class="section-kicker">Tonight's ticket</p>
+      <h2>From the grill</h2>
+
+      <div class="menu-grid">
+
+        <article class="ticket">
+          <div class="ticket-img">
+            <img src="assets/dish-1" alt="Smoked lamb chops on the grill" loading="lazy">
+          </div>
+          <div class="ticket-top">
+            <span class="ticket-num">№ 01</span>
+            <span class="ticket-price">Rs. 950</span>
+          </div>
+          <h3>Smoked Lamb Chops</h3>
+          <p>Marinated 24 hours, finished over charcoal, served with charred lemon.</p>
+          <div class="ticket-perf" aria-hidden="true"></div>
+        </article>
+
+        <article class="ticket">
+          <div class="ticket-img">
+            <img src="assets/dish-2.jpg" alt="Flame-grilled half chicken" loading="lazy">
+          </div>
+          <div class="ticket-top">
+            <span class="ticket-num">№ 02</span>
+            <span class="ticket-price">Rs. 780</span>
+          </div>
+          <h3>Peri-Peri Half Chicken</h3>
+          <p>Flame-grilled, basted twice, rested five minutes before it leaves the kitchen.</p>
+          <div class="ticket-perf" aria-hidden="true"></div>
+        </article>
+
+        <article class="ticket">
+          <div class="ticket-img">
+            <img src="assets/dish-3.jpg" alt="Charred corn with burrata" loading="lazy">
+          </div>
+          <div class="ticket-top">
+            <span class="ticket-num">№ 03</span>
+            <span class="ticket-price">Rs. 620</span>
+          </div>
+          <h3>Charred Corn &amp; Burrata</h3>
+          <p>Sweet corn off the grill, torn burrata, basil oil, smoked sea salt.</p>
+          <div class="ticket-perf" aria-hidden="true"></div>
+        </article>
+
+        <article class="ticket">
+          <div class="ticket-img">
+            <img src="assets/dish-4.jpeg" alt="Mixed grill platter" loading="lazy">
+          </div>
+          <div class="ticket-top">
+            <span class="ticket-num">№ 04</span>
+            <span class="ticket-price">Rs. 1,100</span>
+          </div>
+          <h3>Embers Mixed Platter</h3>
+          <p>Lamb, chicken, and grilled prawns. Built for two, finished tableside.</p>
+          <div class="ticket-perf" aria-hidden="true"></div>
+        </article>
+
+        <article class="ticket">
+          <div class="ticket-img">
+            <img src="assets/dish-5.jpg" alt="Smoked eggplant bharta" loading="lazy">
+          </div>
+          <div class="ticket-top">
+            <span class="ticket-num">№ 05</span>
+            <span class="ticket-price">Rs. 540</span>
+          </div>
+          <h3>Smoked Eggplant Bharta</h3>
+          <p>Charred whole over coals, mashed with garlic, mustard oil, and green chili.</p>
+          <div class="ticket-perf" aria-hidden="true"></div>
+        </article>
+
+        <article class="ticket">
+          <div class="ticket-img">
+            <img src="assets/dish-6.jpg" alt="Grilled banana dessert" loading="lazy">
+          </div>
+          <div class="ticket-top">
+            <span class="ticket-num">№ 06</span>
+            <span class="ticket-price">Rs. 380</span>
+          </div>
+          <h3>Grilled Banana &amp; Honey</h3>
+          <p>Caramelized over low coals, vanilla cream, toasted pistachio.</p>
+          <div class="ticket-perf" aria-hidden="true"></div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ORDER -->
+  <section class="section section-dark" id="order">
+    <div class="wrap order-wrap">
+      <p class="section-kicker section-kicker-light">Get it delivered</p>
+      <h2>Where should we send it?</h2>
+      <p class="order-lead">Tell us where you are. We'll show you the fastest way to get Embers to your door.</p>
+
+      <form class="order-form" id="orderForm">
+        <label for="areaInput" class="visually-hidden">Your area or neighborhood</label>
+        <input type="text" id="areaInput" placeholder="Your area or neighborhood" autocomplete="off">
+        <button type="submit" class="btn btn-primary">Check delivery</button>
+      </form>
+      <p class="order-note" id="orderNote" aria-live="polite">Delivering across the city, 6pm–1am, every day.</p>
+    </div>
+  </section>
+
+  <!-- VISIT -->
+  <section class="section section-visit" id="visit">
+    <div class="wrap visit-wrap">
+      <div class="visit-info">
+        <p class="section-kicker">Or come sit by the grill</p>
+        <h2>Visit us</h2>
+        <dl class="visit-details">
+          <div>
+            <dt>Hours</dt>
+            <dd>6:00 pm – 1:00 am, every day</dd>
+          </div>
+          <div>
+            <dt>Address</dt>
+            <dd>14 Khayaban-e-Iqbal, DHA Phase 5, Karachi</dd>
+          </div>
+          <div>
+            <dt>Reservations</dt>
+            <dd>Walk-ins welcome. Tables by the grill go first.</dd>
+          </div>
+        </dl>
+        <a href="#order" class="btn btn-ghost">Order instead</a>
+      </div>
+      <div class="visit-card" aria-hidden="true">
+        <div class="visit-card-glow"></div>
+        <p class="visit-card-label">TONIGHT</p>
+        <p class="visit-card-big">6PM–1AM</p>
+        <p class="visit-card-sub">Coals lit at 5:30</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p class="wordmark footer-wordmark">Embers</p>
+    <p class="footer-credit">Built as a frontend practice project.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
